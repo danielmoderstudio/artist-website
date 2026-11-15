@@ -6,13 +6,10 @@
   const page = (path) => `${onHomePage ? "dist/" : ""}${path}`;
   const home = onHomePage ? "index.html" : "../index.html";
   const projectItems = [
-    ["All projects", "portfolio.html"],
-    ["Baseball", "portfolio.html?project=baseball"],
-    ["Bottles", "portfolio.html?project=bottles"],
-    ["Balloons", "portfolio.html?project=balloons"],
-    ["Crochet", "portfolio.html?project=crochet"],
-    ["Macramé & Raku", "portfolio.html?project=macrame"],
-    ["Other work", "portfolio.html?project=other"]
+    ["All Work", "portfolio.html"],
+    ["Ceramics", "portfolio.html?project=ceramic"],
+    ["Fiber & Clay", "portfolio.html?project=fiber"],
+    ["Alternative Firing", "portfolio.html?project=alternative"],
   ];
 
   mount.innerHTML = `
