@@ -18,7 +18,14 @@ const portfolioImages = [
   { alt: "Metal macrame vase", projects: ["alternative", "ceramic"], src: "https://images.prismic.io/danielmoderart/sUTJ4EszsxIl7GVG_metal_macrame.jpg?auto=format,compress" },
   { alt: "Crochet pit fire", projects: ["alternative", "ceramic"], src: "https://images.prismic.io/danielmoderart/dl_uXcyBgsi7G44C_ribcage.jpg?auto=format,compress" },
   { alt: "Metal crochet pit fire", projects: ["alternative", "ceramic"], src: "https://images.prismic.io/danielmoderart/bDbxzzgjXBFqY8EE_metal_crochet.jpg?auto=format,compress" },
-  { alt: "Copper mesh raku", projects: ["alternative", "ceramic"], src: "https://images.prismic.io/danielmoderart/A5yFyC3FgqLtlCT__copper-raku-green.jpg?auto=format,compress" }
+  { alt: "Copper mesh raku", projects: ["alternative", "ceramic"], src: "https://images.prismic.io/danielmoderart/A5yFyC3FgqLtlCT__copper-raku-green.jpg?auto=format,compress" },
+  { alt: "City Rhythm", projects: ["drawing"], src: "https://images.prismic.io/danielmoderart/1MxBwKKQFDU8Kg7q_people.jpg?auto=format,compress" },
+  { alt: "Self portrait", projects: ["drawing"], src: "https://images.prismic.io/danielmoderart/QH8rjjSegFuxYSFX_painting-self-portrait.jpg?auto=format,compress" },
+  { alt: "Seams", projects: ["drawing"], src: "https://images.prismic.io/danielmoderart/QuSlqVsHX-zcfkaH_drawing-baseball.jpg?auto=format,compress" },
+  { alt: "Collis", projects: ["drawing"], src: "https://images.prismic.io/danielmoderart/QGjm4JZZQpCt8-O4_collis-drawing.jpg?auto=format,compress" },
+  { alt: "House at Mink Brook", projects: ["drawing"], src: "https://images.prismic.io/danielmoderart/rcqh7lE5YfMabve1_drawing-house.jpg?auto=format,compress" },
+  { alt: "Circles", projects: ["drawing"], src: "https://images.prismic.io/danielmoderart/VzMtEUy0f3VS_wZu_painting-circles.jpeg?auto=format,compress", wide: true },
+
 ];
 
 const projectDetails = {
@@ -33,6 +40,10 @@ const projectDetails = {
   alternative: {
     name: "Alternative Firing",
     description: "Pieces developed through alternative firing processes, including pit-fired work and copper mesh raku."
+  },
+  drawing: {
+    name: "Drawing & Painting",
+    description: "My formal art education focused on drawing and painting. Though I am not actively working in these media, I often find myself returning to the ideas I began exploring in this work."
   }
 };
 
