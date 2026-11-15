@@ -12,8 +12,6 @@
   <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
   <link rel="stylesheet" href="output.css" />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Alpine.js -->
-  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
   <!-- Start - Fonts -->
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -44,58 +42,7 @@
 <body
   class="dark:bg-black bg-white h-screen text-black dark:text-white px-5 md:px-20 opacity-0 animate-fade-in transition duration-500 font-nanumcgothiccoding">
   <!-- Navbar -->
-  <header class="flex w-full overflow-hidden pt-10 pb-1">
-    <nav id="nav" x-data="{ open: false }" role="navigation" class="w-full">
-      <div class="container mx-auto flex flex-wrap items-center md:flex-no-wrap">
-        <div class="mr-4 md:mr-8">
-          <a href="../index.html" class="text-2xl">Daniel Moder</a>
-        </div>
-        <div class="ml-auto md:hidden flex items-center justify-start">
-          <button onclick="menuToggle()" @click="open = !open"
-            class="tap-highlight-transparent text-black dark:text-white w-5 h-5 relative focus:outline-none"
-            @click="open = !open">
-            <span class="sr-only">Open main menu</span>
-            <div class="block w-5 absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
-              <span aria-hidden="true"
-                class="block absolute h-0.5 w-5 bg-current transform transition duration-500 ease-in-out"
-                :class="{'rotate-45': open,' -translate-y-1.5': !open }"></span>
-              <span aria-hidden="true"
-                class="block absolute  h-0.5 w-5 bg-current   transform transition duration-500 ease-in-out"
-                :class="{'opacity-0': open } "></span>
-              <span aria-hidden="true"
-                class="block absolute  h-0.5 w-5 bg-current transform  transition duration-500 ease-in-out"
-                :class="{'-rotate-45': open, ' translate-y-1.5': !open}"></span>
-            </div>
-          </button>
-        </div>
-        <div id="menu"
-          class="w-full h-0 transition-all ease-out duration-500 md:transition-none md:w-auto md:flex-grow md:flex md:items-center">
-          <ul id="ulMenu"
-            class="flex flex-col duration-300 ease-out md:space-x-5 sm:transition-none mt-5 md:flex-row md:items-center md:ml-auto md:mt-0 md:pt-0 md:border-0">
-            <li class="group transition duration-300">
-              <a href="portfolio.html" class="text-2xl">Portfolio
-                <span class="hidden md:block h-0.5 bg-black dark:bg-white"></span>
-              </a>
-            </li>
-            <li class="group transition duration-300">
-              <a href="about_me.html" class="text-2xl">About
-                <span
-                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white">
-                </span>
-              </a>
-            </li>
-            <li class="group transition duration-300">
-              <a href="contact.html" class="text-2xl">Contact
-                <span
-                  class="hidden md:block max-w-0 group-hover:max-w-full transition-all duration-500 h-0.5 bg-black dark:bg-white">
-                </span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-  </header>
+  <div id="site-header"></div>
   <!-- Content -->
   <div class="container mx-auto">
     <section class="pt-10">
@@ -106,7 +53,7 @@
             <div class="w-full p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/2YrGiOecyu6fRHXA_baseball-2.jpeg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Baseball cups"
+                  <img data-project="baseball" alt="Baseball cups"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/2YrGiOecyu6fRHXA_baseball-2.jpeg?auto=format,compress" />
                 </a>
@@ -115,7 +62,7 @@
             <div class="w-full p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/MDhmA6TtPAsp0mgk_baseball-3.jpeg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Baseball tea set"
+                  <img data-project="baseball" alt="Baseball tea set"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/MDhmA6TtPAsp0mgk_baseball-3.jpeg?auto=format,compress" />
                 </a>
@@ -124,7 +71,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/olNgTp58TGWDHPam_baseball-stitched-pot.jpeg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Baseball stitched vase"
+                  <img data-project="baseball" alt="Baseball stitched vase"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/olNgTp58TGWDHPam_baseball-stitched-pot.jpeg?auto=format,compress" />
                 </a>
@@ -133,7 +80,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/QntXeKS_XeI9_-9C_Cow.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Cow head"
+                  <img data-project="other" alt="Cow head"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/QntXeKS_XeI9_-9C_Cow.jpg?auto=format,compress" />
                 </a>
@@ -142,7 +89,7 @@
             <div class="w-full p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/uFK8mDePfIZs2TYK_Mugs.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Wallpaper mugs"
+                  <img data-project="other" alt="Wallpaper mugs"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/uFK8mDePfIZs2TYK_Mugs.jpg?auto=format,compress" />
                 </a>
@@ -152,7 +99,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/k9LJ-GWK3FGiI9e-_Bottles.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Cast bottles"
+                  <img data-project="bottles" alt="Cast bottles"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/k9LJ-GWK3FGiI9e-_Bottles.jpg?auto=format,compress" />
                 </a>
@@ -161,7 +108,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/nDdlLWCujHBu1WQI_bottle_cirlce.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Bottle circle"
+                  <img data-project="bottles" alt="Bottle circle"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/nDdlLWCujHBu1WQI_bottle_cirlce.jpg?auto=format,compress" />
                 </a>
@@ -170,7 +117,7 @@
             <div class="w-full p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/sdq20IIEYexKXQtW_bottle_spectrum.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Bottle spectrum"
+                  <img data-project="bottles" alt="Bottle spectrum"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/sdq20IIEYexKXQtW_bottle_spectrum.jpg?auto=format,compress" />
                 </a>
@@ -179,7 +126,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/4Ssg4vXeRzL6oO-f_balloon_hole.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Balloon stitched"
+                  <img data-project="balloons" alt="Balloon stitched"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/4Ssg4vXeRzL6oO-f_balloon_hole.jpg?auto=format,compress" />
                 </a>
@@ -188,7 +135,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/tSOYmpark-nioZD7_Balloon-light.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Balloon light"
+                  <img data-project="balloons" alt="Balloon light"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/tSOYmpark-nioZD7_Balloon-light.jpg?auto=format,compress" />
                 </a>
@@ -197,7 +144,7 @@
             <div class="w-full p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/JHT15YjNtilcRTSB_Balloons.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Balloons in tree"
+                  <img data-project="balloons" alt="Balloons in tree"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/JHT15YjNtilcRTSB_Balloons.jpg?auto=format,compress" />
                 </a>
@@ -206,7 +153,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/zMs0r3vIxmt4hSa2_crochet.jpeg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Crochet vase"
+                  <img data-project="crochet" alt="Crochet vase"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/zMs0r3vIxmt4hSa2_crochet.jpeg?auto=format,compress" />
                 </a>
@@ -215,7 +162,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/sLW_GQt-49k632Pm_crochet-green.jpeg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Crochet circle vase"
+                  <img data-project="crochet" alt="Crochet circle vase"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/sLW_GQt-49k632Pm_crochet-green.jpeg?auto=format,compress" />
                 </a>
@@ -224,7 +171,7 @@
             <div class="w-full md:w-1/2 p-1">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/dT80zzaw6z3BG35G_macrame-copper-patina.jpeg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Macrame patina vase"
+                  <img data-project="macrame" alt="Macrame patina vase"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/dT80zzaw6z3BG35G_macrame-copper-patina.jpeg?auto=format,compress" />
                 </a>
@@ -236,7 +183,7 @@
             <div class="w-full p-1 md:w-1/2">
               <div class="overflow-hidden h-full w-full ">
                 <a href="https://images.prismic.io/danielmoderart/sUTJ4EszsxIl7GVG_metal_macrame.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Metal macrame vase"
+                  <img data-project="macrame" alt="Metal macrame vase"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/sUTJ4EszsxIl7GVG_metal_macrame.jpg?auto=format,compress" />
                 </a>
@@ -245,7 +192,7 @@
             <div class="w-full p-1 md:w-1/2">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/dl_uXcyBgsi7G44C_ribcage.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Crochet pit fire"
+                  <img data-project="macrame" alt="Crochet pit fire"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/dl_uXcyBgsi7G44C_ribcage.jpg?auto=format,compress" />
                 </a>
@@ -254,7 +201,7 @@
             <div class="w-full p-1 md:w-1/2">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/bDbxzzgjXBFqY8EE_metal_crochet.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Metal crochet pit fire"
+                  <img data-project="macrame" alt="Metal crochet pit fire"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/bDbxzzgjXBFqY8EE_metal_crochet.jpg?auto=format,compress" />
                 </a>
@@ -263,7 +210,7 @@
             <div class="w-full p-1 md:w-1/2">
               <div class="overflow-hidden h-full w-full">
                 <a href="https://images.prismic.io/danielmoderart/A5yFyC3FgqLtlCT__copper-raku-green.jpg?auto=format,compress" data-fancybox="gallery">
-                  <img alt="Copper mesh raku"
+                  <img data-project="macrame" alt="Copper mesh raku"
                     class="block h-full w-full object-cover object-center opacity-0 animate-fade-in transition duration-500 transform scale-100 hover:scale-110"
                     src="https://images.prismic.io/danielmoderart/A5yFyC3FgqLtlCT__copper-raku-green.jpg?auto=format,compress" />
                 </a>
@@ -479,12 +426,35 @@
     </div>
   </footer>
   <script src="fade_in.js"></script>
-  <script src="menu.js"></script>
+
+  <script>
+    const selectedProject = new URLSearchParams(window.location.search).get("project");
+    const projectNames = {
+      baseball: "Baseball",
+      bottles: "Bottles",
+      balloons: "Balloons",
+      crochet: "Crochet",
+      macrame: "Macramé & Raku",
+      other: "Other work"
+    };
+
+    document.querySelectorAll("img[data-project]").forEach((image) => {
+      image.closest("a").dataset.fancybox = `project-${image.dataset.project}`;
+    });
+
+    if (selectedProject && projectNames[selectedProject]) {
+      document.querySelector("h1").textContent = projectNames[selectedProject];
+      document.querySelectorAll("img[data-project]").forEach((image) => {
+        image.closest(".p-1").hidden = image.dataset.project !== selectedProject;
+      });
+    }
+  </script>
 
   <!-- Script for the LightBox -->
   <script>
     Fancybox.bind("[data-fancybox]", {});
   </script>
+  <script src="site-header.js"></script>
 </body>
 
 </html>
