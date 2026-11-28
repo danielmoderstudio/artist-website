@@ -38,12 +38,12 @@ const projectDetails = {
     description: "Clay pieces that explore fiber-inspired forms and details, including crochet, macramé, and stitched surfaces."
   },
   alternative: {
-    name: "Alternative Firing",
-    description: "Pieces developed through alternative firing processes, including pit-fired work and copper mesh raku."
+    name: "Alternative-Fired Ceramics",
+    description: "Despite knowing exactly how these pieces came to be, I still see each of them as a little magic trick. A significant amount of original research went into developing the techniques used in these pieces; I am grateful to Ken Turner, Vicente Garcia, and Marcia Selsor for passing on their own knowledge, on which mine is based."
   },
   drawing: {
     name: "Drawing & Painting",
-    description: "My formal art education focused on drawing and painting. Though I am not actively working in these media, I often find myself returning to the ideas I began exploring in this work."
+    description: "My formal art education up through undergrad focused on drawing and painting. Though I am not actively working in these media, I often find myself returning to the ideas I began exploring in this work."
   }
 };
 

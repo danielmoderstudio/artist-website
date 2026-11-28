@@ -8,7 +8,7 @@
   const projectItems = [
     ["Ceramics", "portfolio.html?project=ceramic"],
     ["Fiber & Clay", "portfolio.html?project=fiber"],
-    ["Alternative Firing", "portfolio.html?project=alternative"],
+    ["Alternative-Fired Ceramics", "portfolio.html?project=alternative"],
     ["Drawing & Painting", "portfolio.html?project=drawing"],
   ];
 
